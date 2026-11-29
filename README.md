@@ -1,5 +1,5 @@
-# mindshit
-An imperative programming language that compiles to brainfuck.
+# ms-lang
+An imperative programming language that compiles to BrainF***.
 
 ## Language Reference
 
