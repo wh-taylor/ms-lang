@@ -1526,7 +1526,7 @@ def main():
     if error:
         print(error)
     else:
-        import brainfuck
-        brainfuck.evaluate(bf)
+        import brainf
+        brainf.evaluate(bf)
 
 if __name__ == '__main__': main()

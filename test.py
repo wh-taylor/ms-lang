@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
-import mindshit as ms
-import brainfuck as bf
+import minds as ms
+import brainf as bf
 
 class Test:
     count = 0
